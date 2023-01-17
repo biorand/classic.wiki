@@ -1,6 +1,6 @@
 # RE 1 cutscene flow chart
 
-Source: https://gamefaqs.gamespot.com/boards/198454-resident-evil/80225484
+Source: https://gamefaqs.gamespot.com/boards/198462-resident-evil-directors-cut/57899736
 
 ```mermaid
 graph TD
