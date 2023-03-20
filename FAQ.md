@@ -9,6 +9,8 @@ _**- Can you share RE1, RE2 and RE3 for PC?**_
 You will have to acquire the PC versions of the games on your own, they will not be shared out from us.
 The versions required are RE1 mediakite, RE2 and RE3 sourcenext. And with classic rebirth patches installed on all of them.
 
+You can get Classic Rebirth for each game from the author Gemini's site here: https://classicrebirth.com/
+
 _**- How do I use Biorand?**_
 
 After running Biorand start off by setting your install locations for you RE game installs. Click on the settings icon (gear icon) and you can set where your RE games are installed from. You'll know if it is correct with Biorand saying "Directory looks good!"
