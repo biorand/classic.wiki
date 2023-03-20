@@ -43,7 +43,8 @@ _**- I couldn't find item "X"**_
 
 Biorand creates a log for each seed, which includes which items are present in it. In Biorand's program you can open the log directly from there at the top. (Of course bear in mind multiple logs depending on which game it is)
 With the log open, press "ctrl + F" to open the find function, and search for the item you want to find. For example RE2 will say at the start of the log which key items are present and in what room. For example it could say "Placing key item (BlueCard x1) in 200:4" this means it has placed the Blue Keycard in room 200 which would be the RPD Main Hall.
-For what each rooms number is, please refer to the debug menu in game or the room number wiki page entry on this guthub.
+For what each rooms number is, please refer to the debug menu in game or the room number wiki page entry on this guthub.<br>
+RE1 List: https://github.com/IntelOrca/biorand/wiki/RE1-Room-List<br>
 
 _**- How does the "Enemy difficulty slider" work?**_
 
