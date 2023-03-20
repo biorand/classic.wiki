@@ -30,7 +30,7 @@ _**- My seed was the same as the last seed?**_
 
 Remember to click the "seed" button for a new seed before generating
 
-_**- Why don't my characters have there voice?**_
+_**- Why don't my characters have their voice?**_
 
 This can be one of two reasons, either you haven't selected a install location for a RE game that contains that character. For example if you have Rebecca using a RE2 characters voice in RE2, you will need to specify RE1s install location for characters from RE1 to have their voice.
 Or, your game install might be faulty and will need reinstalling.
