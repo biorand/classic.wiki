@@ -67,10 +67,6 @@ _**- I have "X" music turned on, but still hear music from the game I'm playing 
 
 Not all the music we have provided, contains its whole soundtrack.
 
-_**- I have gunpowder slider off in RE3 but started with gunpowder?**_
-
-Your starting inventory is not affected by that slider. (But hey free ammo?"
-
 _**- Why can't I play as "X" character in "X" game? or Why isn't "X" npc in "X" game?**_
 
 Were still working on making all our characters available in each game, RE1 especially has limitations compared to RE2 and RE3. Everything will come when its ready!
