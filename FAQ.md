@@ -55,10 +55,6 @@ For RE2, it does two things:
 * Increases the enemy cap per room for lickers, tyrants, and dogs
 So on the easiest setting, you will never got more than two lickers in a room. Except the lab room where they come out the vent.
 
-_**- Why didn't my scenario B starting inventory get randomized?**_
-
-The random starting inventory works by you completing the A scenario first, so that you load the B scenario save of that seed. It randomizes the seeds B scenario save.
-
 _**- Why was "X" npc in my seed but I have them turned off in my NPCs?**_
 
 Some NPCs are required in certain rooms or areas of the game.
